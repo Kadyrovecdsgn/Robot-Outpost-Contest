@@ -1,0 +1,6 @@
+seed 1 checkpoint.pt: Mean return: 50.15/100 | Wins: 2/500
+seed 1 best.pt: Mean return: 50.15/100 | Wins: 2/500
+seed 2 checkpoint.pt: Mean return: 51.90/100 | Wins: 1/500
+seed 2 best.pt: Mean return: 53.61/100 | Wins: 9/500
+seed 3 checkpoint.pt: Mean return: 47.93/100 | Wins: 0/500
+seed 3 best.pt: Mean return: 47.93/100 | Wins: 0/500

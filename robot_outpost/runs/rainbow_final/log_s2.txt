@@ -1,0 +1,50 @@
+[  2500] loss=2.2170 train_ret(last20)= 29.6 skipped=0 SPS= 36.3
+[  5000] loss=1.8416 train_ret(last20)= 34.3 skipped=0 SPS= 25.4
+[  7500] loss=1.5526 train_ret(last20)= 36.6 skipped=0 SPS= 22.9
+[ 10000] loss=1.4563 train_ret(last20)= 41.5 skipped=0 SPS= 22.2
+EVAL 10000 mean=36.60 wins=0.00
+[ 12500] loss=1.4071 train_ret(last20)= 47.0 skipped=0 SPS= 21.1
+[ 15000] loss=1.3780 train_ret(last20)= 41.4 skipped=0 SPS= 20.7
+[ 17500] loss=1.4270 train_ret(last20)= 48.1 skipped=0 SPS= 20.4
+[ 20000] loss=1.4225 train_ret(last20)= 45.9 skipped=0 SPS= 20.0
+EVAL 20000 mean=46.56 wins=0.00
+[ 22500] loss=1.3875 train_ret(last20)= 43.9 skipped=0 SPS= 19.5
+[ 25000] loss=1.4019 train_ret(last20)= 48.0 skipped=0 SPS= 19.8
+[ 27500] loss=1.4139 train_ret(last20)= 48.1 skipped=0 SPS= 19.9
+[ 30000] loss=1.3771 train_ret(last20)= 45.2 skipped=0 SPS= 19.8
+EVAL 30000 mean=48.70 wins=0.02
+[ 32500] loss=1.3931 train_ret(last20)= 46.4 skipped=0 SPS= 19.4
+[ 35000] loss=1.3936 train_ret(last20)= 41.7 skipped=0 SPS= 19.3
+[ 37500] loss=1.3755 train_ret(last20)= 49.0 skipped=0 SPS= 19.2
+[ 40000] loss=1.3594 train_ret(last20)= 49.4 skipped=0 SPS= 19.1
+EVAL 40000 mean=47.76 wins=0.00
+[ 42500] loss=1.3427 train_ret(last20)= 50.0 skipped=0 SPS= 18.9
+[ 45000] loss=1.3346 train_ret(last20)= 47.9 skipped=0 SPS= 18.7
+[ 47500] loss=1.3076 train_ret(last20)= 47.8 skipped=0 SPS= 18.7
+[ 50000] loss=1.3066 train_ret(last20)= 48.8 skipped=0 SPS= 18.6
+EVAL 50000 mean=49.12 wins=0.00
+[ 52500] loss=1.2818 train_ret(last20)= 46.3 skipped=0 SPS= 18.5
+[ 55000] loss=1.2810 train_ret(last20)= 49.0 skipped=0 SPS= 18.5
+[ 57500] loss=1.2770 train_ret(last20)= 46.5 skipped=0 SPS= 18.5
+[ 60000] loss=1.2251 train_ret(last20)= 49.4 skipped=0 SPS= 18.5
+EVAL 60000 mean=52.92 wins=0.00
+[ 62500] loss=1.2130 train_ret(last20)= 52.9 skipped=0 SPS= 18.3
+[ 65000] loss=1.2171 train_ret(last20)= 50.7 skipped=0 SPS= 18.3
+[ 67500] loss=1.2033 train_ret(last20)= 54.3 skipped=0 SPS= 18.3
+[ 70000] loss=1.1991 train_ret(last20)= 45.1 skipped=0 SPS= 18.3
+EVAL 70000 mean=51.28 wins=0.00
+[ 72500] loss=1.1821 train_ret(last20)= 51.1 skipped=0 SPS= 18.2
+[ 75000] loss=1.1816 train_ret(last20)= 54.0 skipped=0 SPS= 18.2
+[ 77500] loss=1.1452 train_ret(last20)= 51.8 skipped=0 SPS= 18.2
+[ 80000] loss=1.1432 train_ret(last20)= 47.0 skipped=0 SPS= 18.3
+EVAL 80000 mean=51.16 wins=0.00
+[ 82500] loss=1.1423 train_ret(last20)= 44.0 skipped=0 SPS= 18.2
+[ 85000] loss=1.0969 train_ret(last20)= 49.7 skipped=0 SPS= 18.1
+[ 87500] loss=1.0989 train_ret(last20)= 50.7 skipped=0 SPS= 18.1
+[ 90000] loss=1.1130 train_ret(last20)= 54.0 skipped=0 SPS= 18.1
+EVAL 90000 mean=57.74 wins=0.02
+[ 92500] loss=1.1167 train_ret(last20)= 50.4 skipped=0 SPS= 18.1
+[ 95000] loss=1.0467 train_ret(last20)= 58.4 skipped=0 SPS= 18.1
+[ 97500] loss=1.0720 train_ret(last20)= 52.5 skipped=0 SPS= 18.1
+[100000] loss=1.0401 train_ret(last20)= 52.8 skipped=0 SPS= 18.2
+EVAL 100000 mean=53.92 wins=0.00

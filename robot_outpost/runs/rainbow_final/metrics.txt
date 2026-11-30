@@ -1,0 +1,4 @@
+Nature CNN     peak of seed-mean curve:  46.52 (at 100000)   mean over checkpoints:  35.25   final:  46.52   per-seed final: [48.3, 47.4, 43.9]
+Rainbow + CV mask peak of seed-mean curve:  50.48 (at 100000)   mean over checkpoints:  46.19   final:  50.48   per-seed final: [49.6, 53.9, 47.9]
+checkpoints above baseline peak: 6/10
+saved C:\Users\Sava\Desktop\RL_contest\robot_outpost\comparison_seeds123.png
